@@ -13,5 +13,5 @@ server:
 
 wolfkin:
   jwt:
-    secret: change_this_secret_for_dev
-    expiration-ms: 3600000
+    secret: verylongdevsecretforwolfkin12345
+    expiration-ms: 86400000
